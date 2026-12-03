@@ -58,7 +58,7 @@ export default function Hero() {
       </div>
 
       <div className="hero-assistant">
-        <p className="hero-assistant-caption">Ask the RAG assistant I built for this site</p>
+        <p className="hero-assistant-caption">Ask the AI assistant for any inquiries you might have about me</p>
         <PromptBox />
       </div>
 
